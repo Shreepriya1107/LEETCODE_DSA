@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0058-length-of-last-word) |
+| [0344-reverse-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0344-reverse-string) |
 | [1108-defanging-an-ip-address](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1108-defanging-an-ip-address) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Math
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0075-sort-colors) |
+| [0344-reverse-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
 | ------- |
