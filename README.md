@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Recursion
 |  |
