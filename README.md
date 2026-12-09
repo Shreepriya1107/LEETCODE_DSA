@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0771-jewels-and-stones](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1108-defanging-an-ip-address) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0345-reverse-vowels-of-a-string) |
 ## Sorting
 |  |
 | ------- |
