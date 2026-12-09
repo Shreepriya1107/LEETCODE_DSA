@@ -29,12 +29,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0075-sort-colors) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
 ## Two Pointers
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0075-sort-colors) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0344-reverse-string) |
 ## Sorting
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
