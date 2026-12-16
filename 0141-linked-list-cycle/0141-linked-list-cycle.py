@@ -7,12 +7,22 @@
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
         h_s=set()
-        cur = head
+        '''cur = head
         while cur:
             if cur in h_s:
                 return True
             h_s.add(cur)
             cur = cur.next
+        return False'''
+        slow = head
+        fast = head
+        while fast and fast.next:
+            fast = fast.next.next
+            slow = slow.next
+            if slow == fast:
+                return True
         return False
+        
+
 
         
