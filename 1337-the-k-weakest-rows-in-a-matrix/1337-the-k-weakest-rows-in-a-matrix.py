@@ -1,0 +1,11 @@
+class Solution:
+    def kWeakestRows(self, mat: list[list[int]], k: int) -> list[int]:
+        heap = []
+        for i in range(len(mat)):
+            heapq.heappush(heap , (sum(mat[i]), i))
+        result = []
+        for i in range(k):
+            s , i = heapq.heappop(heap)
+            result.append(i)
+        
+        return result
