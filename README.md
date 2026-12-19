@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
+| [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0503-next-greater-element-ii](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0682-baseball-game) |
+| [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Quicksort
 |  |
@@ -241,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -257,13 +261,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
