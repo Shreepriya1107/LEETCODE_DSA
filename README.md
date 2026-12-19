@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
 | [0503-next-greater-element-ii](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0682-baseball-game) |
+| [1046-last-stone-weight](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1046-last-stone-weight) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
 ## Two Pointers
 |  |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1046-last-stone-weight](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1046-last-stone-weight) |
 ## Data Stream
 |  |
 | ------- |
