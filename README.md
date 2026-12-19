@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Two Pointers
 |  |
 | ------- |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0682-baseball-game) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Design
 |  |
 | ------- |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Data Stream
 |  |
 | ------- |
