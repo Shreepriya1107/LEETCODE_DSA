@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0621-task-scheduler) |
 | [0682-baseball-game](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0682-baseball-game) |
 | [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
+| [0997-find-the-town-judge](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0771-jewels-and-stones) |
+| [0997-find-the-town-judge](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0997-find-the-town-judge) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
 ## Binary Search
 |  |
@@ -292,4 +294,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
