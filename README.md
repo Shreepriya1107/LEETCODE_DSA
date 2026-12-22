@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0202-happy-number) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0198-house-robber) |
@@ -328,4 +330,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0070-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1137-n-th-tribonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
