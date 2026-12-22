@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0063-unique-paths-ii](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0075-sort-colors) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0141-linked-list-cycle) |
