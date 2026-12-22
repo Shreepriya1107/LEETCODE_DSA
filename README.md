@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
 | [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1137-n-th-tribonacci-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0392-is-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -323,4 +325,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
