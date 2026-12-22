@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0130-surrounded-regions) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0198-house-robber](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0198-house-robber](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0392-is-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1137-n-th-tribonacci-number) |
