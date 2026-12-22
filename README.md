@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
 | [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0392-is-subsequence) |
 ## Greedy
@@ -315,4 +317,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0695-max-area-of-island) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
