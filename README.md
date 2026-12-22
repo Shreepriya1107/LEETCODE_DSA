@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0682-baseball-game) |
 | [0695-max-area-of-island](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0695-max-area-of-island) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0860-lemonade-change) |
 | [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0997-find-the-town-judge) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0767-reorganize-string) |
+| [0860-lemonade-change](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0860-lemonade-change) |
 ## Linked List
 |  |
 | ------- |
