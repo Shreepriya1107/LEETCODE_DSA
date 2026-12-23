@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0997-find-the-town-judge) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1046-last-stone-weight](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1512-number-of-good-pairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Quicksort
 |  |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0860-lemonade-change) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## Linked List
 |  |
 | ------- |
