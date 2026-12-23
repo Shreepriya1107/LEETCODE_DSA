@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0455-assign-cookies) |
 | [0503-next-greater-element-ii](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0503-next-greater-element-ii) |
 | [0621-task-scheduler](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0621-task-scheduler) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0767-reorganize-string) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0392-is-subsequence) |
+| [0435-non-overlapping-intervals](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0435-non-overlapping-intervals) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Greedy
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0134-gas-station) |
+| [0435-non-overlapping-intervals](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Shreepriya1107/LEETCODE_DSA/tree/master/0767-reorganize-string) |
